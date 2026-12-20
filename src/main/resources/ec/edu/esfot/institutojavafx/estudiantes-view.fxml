@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ec.edu.esfot.institutojavafx.controladores.EstudiantesController">
+    <padding><Insets top="18" right="18" bottom="18" left="18"/></padding>
+    <Label text="Consulta de estudiantes" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    <TableView fx:id="tablaEstudiantes" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colNombre" text="Nombre" prefWidth="130"/>
+            <TableColumn fx:id="colApellido" text="Apellido" prefWidth="130"/>
+            <TableColumn fx:id="colCarrera" text="Carrera" prefWidth="150"/>
+            <TableColumn fx:id="colEdad" text="Edad" prefWidth="70"/>
+            <TableColumn fx:id="colPromedio" text="Promedio" prefWidth="90"/>
+        </columns>
+    </TableView>
+    <HBox spacing="10">
+        <Button text="Actualizar" onAction="#cargarEstudiantes"/>
+        <Button text="Volver" onAction="#volver"/>
+    </HBox>
+</VBox>

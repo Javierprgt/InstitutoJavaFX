@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ec.edu.esfot.institutojavafx.controladores.NotasController">
+    <padding><Insets top="18" right="18" bottom="18" left="18"/></padding>
+    <Label fx:id="lblTitulo" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    <TableView fx:id="tablaNotas" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colEstudiante" text="Estudiante" prefWidth="220"/>
+            <TableColumn fx:id="colAsignatura" text="Asignatura" prefWidth="280"/>
+            <TableColumn fx:id="colCalificacion" text="Calificación" prefWidth="120"/>
+        </columns>
+    </TableView>
+    <Button text="Volver" onAction="#volver"/>
+</VBox>
