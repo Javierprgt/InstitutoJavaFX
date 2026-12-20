@@ -63,4 +63,20 @@ InstitutoJavaFX/
         └── notas-view.fxml
 ```
 
+## Usuarios creados para pruebas
+
+| ID | Nombre | Usuario | Contraseña | Perfil |
+| --- | --- | --- | --- | --- |
+| 1 | Ana Lopez | `ana` | `ana123` | ESTUDIANTE |
+| 2 | Luis Perez | `luis` | `luis123` | ESTUDIANTE |
+| 3 | Maria Torres | `maria` | `maria123` | ESTUDIANTE |
+| 4 | Profesor 1 (sin registro en `estudiantes`) | `profesor` | `profe123` | PROFESOR |
+| 5 | Profesor 2 (sin registro en `estudiantes`) | `profesor2` | `profe456` | PROFESOR |
+| 6 | Diego Vera | `diego` | `diego123` | ESTUDIANTE |
+| 7 | Sofia Ruiz | `sofia` | `sofia123` | ESTUDIANTE |
+| 8 | Carlos Mendoza | `carlos` | `carlos123` | ESTUDIANTE |
+| 9 | Valeria Naranjo | `valeria` | `valeria123` | ESTUDIANTE |
+| 10 | Mateo Reyes | `mateo` | `mateo123` | ESTUDIANTE |
+
+
 
