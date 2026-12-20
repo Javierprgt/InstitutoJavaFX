@@ -59,5 +59,10 @@ InstitutoJavaFX/
         ├── profesor-menu-view.fxml
         ├── estudiantes-view.fxml
         ├── asignaturas-view.fxml
+
+```
+
+
+
         ├── registrar-nota-view.fxml
         └── notas-view.fxml
